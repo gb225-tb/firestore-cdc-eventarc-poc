@@ -1,0 +1,6 @@
+project_id         = "sand-480914"
+region             = "us-central1"
+firestore_location = "nam5"
+database_name      = "(default)"
+pubsub_topic_name  = "firestore-cdc-events"
+collections        = ["products", "variants", "skus"]
